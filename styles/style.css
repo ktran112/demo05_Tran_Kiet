@@ -1,1 +1,40 @@
 
+
+#logo {
+    width: 6vw;
+    height: 100%;
+}
+
+.display-5 {
+    text-align: center;
+}
+
+.mb-4 {
+    text-align: center;
+}
+
+.d-block {
+    padding-top: 10vh;
+    height: 100%;
+    width: 20vw;
+}
+
+.card {
+    margin: 2vw;
+    padding: 1vw;
+}
+
+.PC {
+    height: 100%;
+    width: 20vw;
+}
+
+#powerhungryslogan {
+    text-decoration: line-through;
+} 
+
+#enlargedpc {
+    width: 25vw;
+    margin-top: -5vh;
+    margin-bottom: -4vh;
+}
